@@ -1,0 +1,67 @@
+{
+  "name": "dsh-renovation-ledger",
+  "version": "0.1.0",
+  "description": "A local renovation ledger for DeepSeek Harness with contract totals, remaining balances, a date-based timeline, and Excel export.",
+  "license": "MIT",
+  "author": "peace-dove",
+  "homepage": "https://github.com/peace-dove/dsh-renovation-ledger#readme",
+  "bugs": {
+    "url": "https://github.com/peace-dove/dsh-renovation-ledger/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peace-dove/dsh-renovation-ledger.git"
+  },
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "renovation",
+    "ledger"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "check": "node --check client.js && node --check index.js && node scripts/build-client.mjs --check",
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "DEVELOPMENT.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-test-renderer": "^19.3.1"
+  }
+}
