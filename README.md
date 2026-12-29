@@ -41,10 +41,10 @@
 
 ## 插件市场索引
 
-仓库里提供了 DSH `format: 1` 的插件索引，单独放在 `market-index` 分支（main 保持单个发布提交）。在 DSH 0.4 的「插件」页先到「实验性插件」里开启「自定义插件索引」，再到「发现 → 添加索引源」中添加：
+仓库里提供了 DSH `format: 1` 的插件索引 `market/index.json`。在 DSH 0.4 的「插件」页先到「实验性插件」里开启「自定义插件索引」，再到「发现 → 添加索引源」中添加：
 
 ```text
-https://raw.githubusercontent.com/peace-dove/dsh-renovation-ledger/market-index/index.json
+https://raw.githubusercontent.com/peace-dove/dsh-renovation-ledger/main/market/index.json
 ```
 
 当前索引指向 main 上的固定 Git 提交；发布到 npm 后会改为 npm 版本来源。

@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Renovation ledger",
+    "zh": "装修账本"
+  },
+  "description": {
+    "en": "Plugin index for the Renovation ledger extension for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 装修账本扩展的插件索引。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-renovation-ledger",
+      "title": {
+        "en": "Renovation ledger",
+        "zh": "装修账本"
+      },
+      "description": {
+        "en": "Record renovation payments and link them to a contract or project to see its total, paid, and remaining amounts. Bills also build a timeline by date, alongside manual milestones such as start of work or inspections. Excel export is included. Data stays on this device. Open Renovation ledger from the left sidebar.",
+        "zh": "手动记录每笔装修付款并关联合同或项目，自动汇总每个合同的总价、已付和剩余，并按日期自动生成时间线（也可手记开工、验收等事件）。支持导出 Excel。数据只保存在本机，可从左侧边栏的“装修账本”打开。"
+      },
+      "icon": "icon.svg",
+      "author": "peace-dove",
+      "homepage": "https://github.com/peace-dove/dsh-renovation-ledger#readme",
+      "repository": {
+        "url": "https://github.com/peace-dove/dsh-renovation-ledger"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798563671,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/peace-dove/dsh-renovation-ledger",
+            "commit": "d13cbe2c324e925b3c130df728bf190d6bec56bb"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
